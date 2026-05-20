@@ -1,88 +1,129 @@
 # Jamie Thornberry
 
-Writer • Cultural Philosopher • Theologian • Publisher • Creative Architect
+Writer • Theologian • Philosopher • Publisher
 
-Building intellectual, theological, and cultural frameworks through writing, publishing, media systems, and long-form educational architecture.
+Long-form essays and structured works on Christian theology, philosophy of consciousness, cultural analysis, symbolism, and human meaning.
 
 ---
 
 ## Overview
 
-My work explores the intersection of:
+I produce long-form written work focused on the intersection of faith, thought, culture, and human formation. My work develops structured frameworks for understanding consciousness, ethics, civilization, and spiritual reality through disciplined theological and philosophical inquiry.
 
-- Christian theology
-- Philosophy of consciousness
-- Human flourishing
-- Symbolism and meaning
-- Civilization and culture
-- Narrative architecture
-- Editorial ecosystems
-- Publishing infrastructure
-
-I am especially interested in restoring clarity, wisdom, virtue, transcendence, and ordered thought within modern culture through disciplined writing and media development.
-
----
-
-## Primary Initiatives
-
-### LoveLifeLight Publishing
-A publishing and media initiative focused on educational, philosophical, theological, and culture-centered works.
-
-### No Fear Eschatology
-A Christ-centered exploration of biblical prophecy that prioritizes hope, clarity, historical grounding, and faithful living over sensationalism.
-
-### Systematic Devotions
-A structured devotional and contemplative writing framework integrating poetry, theology, meditation, and reflective philosophy.
-
-### The Encountering
-A symbolic narrative fiction project exploring consciousness, meaning, memory, and spiritual reality.
+This includes publishing, essay development, narrative construction, and editorial system design for sustained intellectual work.
 
 ---
 
 ## Focus Areas
 
-- Theology and biblical studies
-- Philosophy and metaphysics
-- Consciousness and perception
-- Symbolism and archetypal structure
-- Cultural criticism
-- Civilization studies
-- Editorial systems
-- Publishing strategy
-- Story and mythic architecture
-- Educational media ecosystems
+- Christian theology and biblical interpretation  
+- Philosophy of consciousness and human experience  
+- Cultural analysis and civilizational dynamics  
+- Symbolism, narrative structure, and meaning systems  
+- Ethics, virtue, and human formation  
+- Long-form essay writing and publishing systems  
+- Educational and editorial frameworks  
+
+---
+
+## Featured Work
+
+### LoveLifeLight Publishing
+A publishing initiative dedicated to theological, philosophical, and educational writing centered on truth, clarity, and human flourishing.
+
+### No Fear Eschatology
+A structured exploration of biblical prophecy emphasizing historical grounding, interpretive balance, and faithful Christian hope.
+
+### Systematic Devotions
+A structured devotional framework combining theological reflection, poetic writing, and contemplative study.
+
+### The Encountering
+A narrative and symbolic fiction project exploring consciousness, memory, meaning, and spiritual perception.
+
+---
+
+## Writing & Samples
+
+> “Truth is not discovered by force of argument alone, but by the steady alignment of mind, conscience, and reality.”
+
+> “What is unseen shapes what is seen; meaning precedes structure.”
+
+> “A civilization reflects the inner order of the minds that sustain it.”
+
+---
+
+## Publications & Platforms
+
+- Writing archive: (add link)
+- Essays & long-form articles: (add link)
+- Video / teaching content: (add link)
+- Publishing initiatives: (add link)
+
+---
+
+## Research & Intellectual Interests
+
+- Theology and biblical studies  
+- Philosophy of mind and consciousness  
+- Symbolic systems and archetypal patterns  
+- Cultural formation and civilizational change  
+- Epistemology and ethics  
+- Narrative intelligence and mythic structure  
+
+---
+
+## Working Perspective
+
+Thought is not passive observation—it is formative participation in reality.
+
+Cultural stability depends on the preservation of truth, beauty, virtue, and coherent meaning structures across generations.
 
 ---
 
 ## Current Development
 
-- Editorial reading-room architecture
-- Long-form article ecosystems
-- Discoverability and publishing systems
-- Knowledge frameworks
-- Christian educational resources
-- Philosophical media strategy
-- Structured content libraries
+- Long-form essay systems  
+- Editorial and publishing architecture  
+- Knowledge structuring frameworks  
+- Educational content ecosystems  
+- Narrative and symbolic writing projects  
 
 ---
 
-## Core Perspective
+## Contact & Presence
 
-Technology should strengthen wisdom rather than replace it.
-
-Civilizations endure where truth, beauty, discipline, virtue, transcendence, and meaningful order are preserved.
-
----
-
-## Building Toward
-
-- Enduring educational systems
-- Long-form intellectual publishing
-- Philosophical and theological media
-- Structured editorial ecosystems
-- High-trust knowledge architecture
-- Symbolic and narrative worlds
+- GitHub: @yourusername  
+- Writing platforms: (add links as needed)
 
 ---
 
 > “Light reveals what darkness cannot sustain.”
+# These are supported funding model platforms
+
+github: [drugfreeusee-gif]
+
+patreon: lovelifelight
+
+buy_me_a_coffee: lovelifelightpublishing
+
+open_collective:
+ko_fi:
+tidelift:
+community_bridge:
+liberapay:
+issuehunt:
+lfx_crowdfunding:
+polar:
+thanks_dev:
+
+custom:
+  - https://www.patreon.com/c/lovelifelight
+  - https://buymeacoffee.com/lovelifelightpublishing
+  - https://www.facebook.com/Galileanfollower
+  - https://www.linkedin.com/in/jamie-v-thornberry/
+  - https://www.youtube.com/@LoveLifeLightChannel
+  - https://substack.com/@lovelifelight
+  - https://www.instagram.com/love4ulight2u/?hl=en
+  - https://www.tiktok.com/@lovelifelightseeker
+  - https://www.amazon.com/author/jamiethornberrylove-life-light
+  - https://thefixedpoint.com
